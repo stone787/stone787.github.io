@@ -1,8 +1,8 @@
 # stone787.github.io
 
-只做跳转：
+只做跳转，代码都在 [stone787/code-to-video](https://github.com/stone787/code-to-video)。
 
-- `stone787.github.io/` → [stone787.github.io/animations/](https://stone787.github.io/animations/)
-- `stone787.github.io/countryball/` → [stone787.github.io/animations/countryball/](https://stone787.github.io/animations/countryball/)（国家球搬进合集仓库之前的旧地址）
+- `stone787.github.io/` → [stone787.github.io/code-to-video/](https://stone787.github.io/code-to-video/)
+- 旧地址 `/animations/…`、`/countryball/…` 也都跳到 `/code-to-video/` 下面对应的页面
 
-代码都在 [stone787/animations](https://github.com/stone787/animations)。作者 包工头石头 · X [@stonetrxx](https://x.com/stonetrxx)
+作者 包工头石头 · X [@stonetrxx](https://x.com/stonetrxx)

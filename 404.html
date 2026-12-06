@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>跳转中…</title>
+<script>
+  // 旧地址 /animations/…、/countryball/… 都搬进了 /code-to-video/
+  var p = location.pathname, to = null;
+  if (/^\/animations(\/|$)/.test(p)) to = p.replace(/^\/animations/, '/code-to-video');
+  else if (/^\/countryball(\/|$)/.test(p)) to = p.replace(/^\/countryball/, '/code-to-video/countryball');
+  if (to) location.replace(to + location.search + location.hash);
+</script>
+</head>
+<body style="font:16px -apple-system,'PingFang SC',sans-serif;padding:40px">
+没找到这个页面。作品都在 <a href="/code-to-video/">stone787.github.io/code-to-video</a>
+</body>
+</html>
